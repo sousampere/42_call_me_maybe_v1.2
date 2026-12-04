@@ -6,7 +6,7 @@
 
 Personnal implementation of the call_me_maybe project of school 42.
 
-![Video](https://i.ibb.co/hx5gwN6T/Enregistrement-de-l-e-cran-2026-03-08-a-16-42-20.gif)
+![Preview](https://i.ibb.co/hx5gwN6T/Enregistrement-de-l-e-cran-2026-03-08-a-16-42-20.gif)
 
 
 ## Description
